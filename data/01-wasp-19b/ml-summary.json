@@ -1,0 +1,18 @@
+{
+  "planet": "WASP-19b",
+  "configuration": {
+    "features": [
+      "Fitted depth (ppm)",
+      "Depth uncertainty (ppm)",
+      "Red-noise S/N",
+      "Red-noise beta",
+      "Residual RMS (ppm)",
+      "Eclipse improvement (delta chi-squared)",
+      "Strongest nearby-control S/N",
+      "Positive-depth sector fraction",
+      "Inter-sector depth scatter",
+      "Baseline-to-baseline depth shift",
+      "Positive depth under both baselines"
+    ]
+  }
+}

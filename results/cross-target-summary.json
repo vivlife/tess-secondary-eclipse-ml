@@ -1,0 +1,674 @@
+{
+  "aggregate_metrics": {
+    "fixed_rule_false_alarm_rate": 0,
+    "held_out_null_trials": 960,
+    "held_out_positive_trials": 960,
+    "ml_false_alarm_rate": 0.0010416666666666667,
+    "roc_auc": 0.9273426649305556,
+    "targets_with_lower_50pct_recovery_floor": 4,
+    "targets_with_no_extra_false_alarms": 7
+  },
+  "analysis": "LEAPS secondary-eclipse leave-one-planet-out ML reliability validation",
+  "classifier": "RandomForestClassifier (500 trees, min_samples_leaf=4)",
+  "feature_set": [
+    "Fitted depth (ppm)",
+    "Depth uncertainty (ppm)",
+    "Red-noise S/N",
+    "Red-noise beta",
+    "Residual RMS (ppm)",
+    "Eclipse improvement (delta chi-squared)",
+    "Strongest nearby-control S/N",
+    "Positive-depth sector fraction",
+    "Inter-sector depth scatter",
+    "Baseline-to-baseline depth shift",
+    "Positive depth under both baselines"
+  ],
+  "input_planets": [
+    "WASP-19b",
+    "WASP-121b",
+    "KELT-9 b",
+    "KELT-20 b",
+    "WASP-12 b",
+    "HAT-P-7 b",
+    "WASP-46 b",
+    "WASP-18 b"
+  ],
+  "input_trial_tables": [
+    "data/01-wasp-19b/ml-trials.csv",
+    "data/02-wasp-121b/ml-trials.csv",
+    "data/03-kelt-9b/ml-trials.csv",
+    "data/04-kelt-20b/ml-trials.csv",
+    "data/05-wasp-12b/ml-trials.csv",
+    "data/06-hat-p-7b/ml-trials.csv",
+    "data/07-wasp-46b/ml-trials.csv",
+    "data/08-wasp-18b/ml-trials.csv"
+  ],
+  "message": "Leave-one-planet-out ROC-AUC 0.93; aggregate ML false-alarm rate 0.1%. This leave-one-planet-out study did not establish a universal, zero-false-alarm improvement over LEAPS' physics-first fixed-phase rule. Use the scores as a reliability experiment, not a detector.",
+  "per_target": [
+    {
+      "fixed_rule_false_alarm_rate": 0,
+      "fixed_rule_recovery_50_ppm": null,
+      "held_out_null_trials": 120,
+      "held_out_positive_trials": 120,
+      "ml_false_alarm_rate": 0,
+      "ml_recovery_50_ppm": null,
+      "planet": "WASP-19b",
+      "recovery_curve": [
+        {
+          "injected_depth_ppm": 0,
+          "ml_recovery": 0,
+          "rule_recovery": 0,
+          "trials": 120
+        },
+        {
+          "injected_depth_ppm": 25,
+          "ml_recovery": 0,
+          "rule_recovery": 0,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 50,
+          "ml_recovery": 0,
+          "rule_recovery": 0,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 75,
+          "ml_recovery": 0,
+          "rule_recovery": 0,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 100,
+          "ml_recovery": 0,
+          "rule_recovery": 0,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 150,
+          "ml_recovery": 0,
+          "rule_recovery": 0,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 200,
+          "ml_recovery": 0,
+          "rule_recovery": 0,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 300,
+          "ml_recovery": 0.06666666666666667,
+          "rule_recovery": 0,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 400,
+          "ml_recovery": 0.3333333333333333,
+          "rule_recovery": 0,
+          "trials": 15
+        }
+      ],
+      "roc_auc": 0.8607638888888889,
+      "source_trials": "data/01-wasp-19b/ml-trials.csv",
+      "threshold": 0.9864263403263405,
+      "training_planets": [
+        "WASP-121b",
+        "KELT-9 b",
+        "KELT-20 b",
+        "WASP-12 b",
+        "HAT-P-7 b",
+        "WASP-46 b",
+        "WASP-18 b"
+      ]
+    },
+    {
+      "fixed_rule_false_alarm_rate": 0,
+      "fixed_rule_recovery_50_ppm": 242.30769230769232,
+      "held_out_null_trials": 120,
+      "held_out_positive_trials": 120,
+      "ml_false_alarm_rate": 0,
+      "ml_recovery_50_ppm": 104.16666666666667,
+      "planet": "WASP-121b",
+      "recovery_curve": [
+        {
+          "injected_depth_ppm": 0,
+          "ml_recovery": 0,
+          "rule_recovery": 0,
+          "trials": 120
+        },
+        {
+          "injected_depth_ppm": 25,
+          "ml_recovery": 0,
+          "rule_recovery": 0,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 50,
+          "ml_recovery": 0,
+          "rule_recovery": 0,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 75,
+          "ml_recovery": 0.06666666666666667,
+          "rule_recovery": 0,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 100,
+          "ml_recovery": 0.4666666666666667,
+          "rule_recovery": 0,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 150,
+          "ml_recovery": 0.8666666666666667,
+          "rule_recovery": 0,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 200,
+          "ml_recovery": 1,
+          "rule_recovery": 0.13333333333333333,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 300,
+          "ml_recovery": 1,
+          "rule_recovery": 1,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 400,
+          "ml_recovery": 1,
+          "rule_recovery": 1,
+          "trials": 15
+        }
+      ],
+      "roc_auc": 0.9772222222222222,
+      "source_trials": "data/02-wasp-121b/ml-trials.csv",
+      "threshold": 0.9912420634920635,
+      "training_planets": [
+        "WASP-19b",
+        "KELT-9 b",
+        "KELT-20 b",
+        "WASP-12 b",
+        "HAT-P-7 b",
+        "WASP-46 b",
+        "WASP-18 b"
+      ]
+    },
+    {
+      "fixed_rule_false_alarm_rate": 0,
+      "fixed_rule_recovery_50_ppm": 96.875,
+      "held_out_null_trials": 120,
+      "held_out_positive_trials": 120,
+      "ml_false_alarm_rate": 0,
+      "ml_recovery_50_ppm": null,
+      "planet": "KELT-9 b",
+      "recovery_curve": [
+        {
+          "injected_depth_ppm": 0,
+          "ml_recovery": 0,
+          "rule_recovery": 0,
+          "trials": 120
+        },
+        {
+          "injected_depth_ppm": 25,
+          "ml_recovery": 0,
+          "rule_recovery": 0,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 50,
+          "ml_recovery": 0,
+          "rule_recovery": 0,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 75,
+          "ml_recovery": 0,
+          "rule_recovery": 0.26666666666666666,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 100,
+          "ml_recovery": 0,
+          "rule_recovery": 0.5333333333333333,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 150,
+          "ml_recovery": 0,
+          "rule_recovery": 1,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 200,
+          "ml_recovery": 0,
+          "rule_recovery": 1,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 300,
+          "ml_recovery": 0,
+          "rule_recovery": 1,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 400,
+          "ml_recovery": 0,
+          "rule_recovery": 1,
+          "trials": 15
+        }
+      ],
+      "roc_auc": 0.9866666666666667,
+      "source_trials": "data/03-kelt-9b/ml-trials.csv",
+      "threshold": 0.9984500000000001,
+      "training_planets": [
+        "WASP-19b",
+        "WASP-121b",
+        "KELT-20 b",
+        "WASP-12 b",
+        "HAT-P-7 b",
+        "WASP-46 b",
+        "WASP-18 b"
+      ]
+    },
+    {
+      "fixed_rule_false_alarm_rate": 0,
+      "fixed_rule_recovery_50_ppm": 190.625,
+      "held_out_null_trials": 120,
+      "held_out_positive_trials": 120,
+      "ml_false_alarm_rate": 0,
+      "ml_recovery_50_ppm": 115.625,
+      "planet": "KELT-20 b",
+      "recovery_curve": [
+        {
+          "injected_depth_ppm": 0,
+          "ml_recovery": 0,
+          "rule_recovery": 0,
+          "trials": 120
+        },
+        {
+          "injected_depth_ppm": 25,
+          "ml_recovery": 0,
+          "rule_recovery": 0,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 50,
+          "ml_recovery": 0.06666666666666667,
+          "rule_recovery": 0,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 75,
+          "ml_recovery": 0.3333333333333333,
+          "rule_recovery": 0,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 100,
+          "ml_recovery": 0.3333333333333333,
+          "rule_recovery": 0,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 150,
+          "ml_recovery": 0.8666666666666667,
+          "rule_recovery": 0.06666666666666667,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 200,
+          "ml_recovery": 0.8666666666666667,
+          "rule_recovery": 0.6,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 300,
+          "ml_recovery": 0.9333333333333333,
+          "rule_recovery": 1,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 400,
+          "ml_recovery": 0.9333333333333333,
+          "rule_recovery": 1,
+          "trials": 15
+        }
+      ],
+      "roc_auc": 0.925,
+      "source_trials": "data/04-kelt-20b/ml-trials.csv",
+      "threshold": 0.9976833333333334,
+      "training_planets": [
+        "WASP-19b",
+        "WASP-121b",
+        "KELT-9 b",
+        "WASP-12 b",
+        "HAT-P-7 b",
+        "WASP-46 b",
+        "WASP-18 b"
+      ]
+    },
+    {
+      "fixed_rule_false_alarm_rate": 0,
+      "fixed_rule_recovery_50_ppm": 243.75,
+      "held_out_null_trials": 120,
+      "held_out_positive_trials": 120,
+      "ml_false_alarm_rate": 0.008333333333333333,
+      "ml_recovery_50_ppm": 110.71428571428571,
+      "planet": "WASP-12 b",
+      "recovery_curve": [
+        {
+          "injected_depth_ppm": 0,
+          "ml_recovery": 0.008333333333333333,
+          "rule_recovery": 0,
+          "trials": 120
+        },
+        {
+          "injected_depth_ppm": 25,
+          "ml_recovery": 0,
+          "rule_recovery": 0,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 50,
+          "ml_recovery": 0,
+          "rule_recovery": 0,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 75,
+          "ml_recovery": 0.3333333333333333,
+          "rule_recovery": 0,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 100,
+          "ml_recovery": 0.4,
+          "rule_recovery": 0,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 150,
+          "ml_recovery": 0.8666666666666667,
+          "rule_recovery": 0.06666666666666667,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 200,
+          "ml_recovery": 1,
+          "rule_recovery": 0.26666666666666666,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 300,
+          "ml_recovery": 0.9333333333333333,
+          "rule_recovery": 0.8,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 400,
+          "ml_recovery": 1,
+          "rule_recovery": 1,
+          "trials": 15
+        }
+      ],
+      "roc_auc": 0.9489583333333333,
+      "source_trials": "data/05-wasp-12b/ml-trials.csv",
+      "threshold": 0.9667886002886007,
+      "training_planets": [
+        "WASP-19b",
+        "WASP-121b",
+        "KELT-9 b",
+        "KELT-20 b",
+        "HAT-P-7 b",
+        "WASP-46 b",
+        "WASP-18 b"
+      ]
+    },
+    {
+      "fixed_rule_false_alarm_rate": 0,
+      "fixed_rule_recovery_50_ppm": 122.91666666666667,
+      "held_out_null_trials": 120,
+      "held_out_positive_trials": 120,
+      "ml_false_alarm_rate": 0,
+      "ml_recovery_50_ppm": 92.1875,
+      "planet": "HAT-P-7 b",
+      "recovery_curve": [
+        {
+          "injected_depth_ppm": 0,
+          "ml_recovery": 0,
+          "rule_recovery": 0,
+          "trials": 120
+        },
+        {
+          "injected_depth_ppm": 25,
+          "ml_recovery": 0,
+          "rule_recovery": 0,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 50,
+          "ml_recovery": 0,
+          "rule_recovery": 0,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 75,
+          "ml_recovery": 0.13333333333333333,
+          "rule_recovery": 0,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 100,
+          "ml_recovery": 0.6666666666666666,
+          "rule_recovery": 0.13333333333333333,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 150,
+          "ml_recovery": 1,
+          "rule_recovery": 0.9333333333333333,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 200,
+          "ml_recovery": 1,
+          "rule_recovery": 1,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 300,
+          "ml_recovery": 1,
+          "rule_recovery": 1,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 400,
+          "ml_recovery": 1,
+          "rule_recovery": 1,
+          "trials": 15
+        }
+      ],
+      "roc_auc": 0.9699305555555556,
+      "source_trials": "data/06-hat-p-7b/ml-trials.csv",
+      "threshold": 0.9546325396825397,
+      "training_planets": [
+        "WASP-19b",
+        "WASP-121b",
+        "KELT-9 b",
+        "KELT-20 b",
+        "WASP-12 b",
+        "WASP-46 b",
+        "WASP-18 b"
+      ]
+    },
+    {
+      "fixed_rule_false_alarm_rate": 0,
+      "fixed_rule_recovery_50_ppm": null,
+      "held_out_null_trials": 120,
+      "held_out_positive_trials": 120,
+      "ml_false_alarm_rate": 0,
+      "ml_recovery_50_ppm": 337.5,
+      "planet": "WASP-46 b",
+      "recovery_curve": [
+        {
+          "injected_depth_ppm": 0,
+          "ml_recovery": 0,
+          "rule_recovery": 0,
+          "trials": 120
+        },
+        {
+          "injected_depth_ppm": 25,
+          "ml_recovery": 0.06666666666666667,
+          "rule_recovery": 0,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 50,
+          "ml_recovery": 0,
+          "rule_recovery": 0,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 75,
+          "ml_recovery": 0.06666666666666667,
+          "rule_recovery": 0,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 100,
+          "ml_recovery": 0,
+          "rule_recovery": 0,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 150,
+          "ml_recovery": 0.13333333333333333,
+          "rule_recovery": 0,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 200,
+          "ml_recovery": 0.26666666666666666,
+          "rule_recovery": 0,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 300,
+          "ml_recovery": 0.4,
+          "rule_recovery": 0,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 400,
+          "ml_recovery": 0.6666666666666666,
+          "rule_recovery": 0,
+          "trials": 15
+        }
+      ],
+      "roc_auc": 0.7940277777777778,
+      "source_trials": "data/07-wasp-46b/ml-trials.csv",
+      "threshold": 0.9962000000000001,
+      "training_planets": [
+        "WASP-19b",
+        "WASP-121b",
+        "KELT-9 b",
+        "KELT-20 b",
+        "WASP-12 b",
+        "HAT-P-7 b",
+        "WASP-18 b"
+      ]
+    },
+    {
+      "fixed_rule_false_alarm_rate": 0,
+      "fixed_rule_recovery_50_ppm": 93.75,
+      "held_out_null_trials": 120,
+      "held_out_positive_trials": 120,
+      "ml_false_alarm_rate": 0,
+      "ml_recovery_50_ppm": 103.125,
+      "planet": "WASP-18 b",
+      "recovery_curve": [
+        {
+          "injected_depth_ppm": 0,
+          "ml_recovery": 0,
+          "rule_recovery": 0,
+          "trials": 120
+        },
+        {
+          "injected_depth_ppm": 25,
+          "ml_recovery": 0,
+          "rule_recovery": 0,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 50,
+          "ml_recovery": 0,
+          "rule_recovery": 0,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 75,
+          "ml_recovery": 0.4666666666666667,
+          "rule_recovery": 0.2,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 100,
+          "ml_recovery": 0.4666666666666667,
+          "rule_recovery": 0.6,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 150,
+          "ml_recovery": 1,
+          "rule_recovery": 1,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 200,
+          "ml_recovery": 1,
+          "rule_recovery": 1,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 300,
+          "ml_recovery": 1,
+          "rule_recovery": 1,
+          "trials": 15
+        },
+        {
+          "injected_depth_ppm": 400,
+          "ml_recovery": 1,
+          "rule_recovery": 1,
+          "trials": 15
+        }
+      ],
+      "roc_auc": 0.9793749999999999,
+      "source_trials": "data/08-wasp-18b/ml-trials.csv",
+      "threshold": 0.9908740981240981,
+      "training_planets": [
+        "WASP-19b",
+        "WASP-121b",
+        "KELT-9 b",
+        "KELT-20 b",
+        "WASP-12 b",
+        "HAT-P-7 b",
+        "WASP-46 b"
+      ]
+    }
+  ],
+  "random_seed": 20260715,
+  "recommendation": "This leave-one-planet-out study did not establish a universal, zero-false-alarm improvement over LEAPS' physics-first fixed-phase rule. Use the scores as a reliability experiment, not a detector.",
+  "scientific_scope": [
+    "For each evaluation, neither the model nor its probability threshold sees any trial from the held-out planet.",
+    "All labels are known injection or null labels generated from LEAPS-cleaned real TESS residuals, not hand labels or claimed astronomical discoveries.",
+    "A score still requires LEAPS' positive-depth and nearby-control safety guard and never changes the normal LEAPS eclipse result.",
+    "This is a transferability test across the selected targets, not proof of performance for every star, passband, cadence, or form of astrophysical false positive."
+  ],
+  "version": 1
+}
